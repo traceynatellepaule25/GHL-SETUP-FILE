@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://axisai.us/sitemap.xml
+Host: axisai.us
+
+# Helpful AI files
+Allow: /llm.txt
+Allow: /faq.html
+Allow: /about.html
+Allow: /404.html
